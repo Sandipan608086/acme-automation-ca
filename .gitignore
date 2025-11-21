@@ -1,0 +1,29 @@
+# Configuration files with sensitive data
+Config/config.php
+
+# Logs
+logs/
+*.log
+
+# Environment files
+.env
+.env.local
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Vendor/Dependencies (if using Composer)
+vendor/
+
+# Temporary files
+tmp/
+temp/
+*.tmp

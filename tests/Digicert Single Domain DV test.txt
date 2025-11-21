@@ -1,0 +1,118 @@
+DB: 
+INSERT INTO `https_acme_accounts` (`ID`, `customer_id`, `order_id`, `product_code`, `product_validity`, `certvalidation`, `ca_id`, `acme_type`, `prevalidation_id`, `ca_cert_id`, `web_server`, `brand`, `notification_email`, `acme_directory_url`, `acme_eab_key`, `acme_hmac_key`, `tc_agreed`, `create_date`, `current_status`) VALUES
+(1, 'CUST000001', 'ORD00001', 'ssl_dv_rapidssl', 24, 'DV', '', 'new', '', '89989989878', -1, 'digicert', 'sandipan@adwebtech.com', 'http://localhost/acme/directory/633239d3bb352061', 'd5a5ac044190a0388e633d492429e788', '227ef7971a22bff5ae2e1225812ce7cb29ccf2804dae423ae352185661043a0f', 1, '2025-11-18 07:55:30', 'active');
+
+
+  === ACME Account Testing ===
+
+✓ Controller initialized successfully
+
+TEST 1: DigiCert DV Certificate - New Order
+------------------------------------------------------------
+Input Parameters:
+  - ACME Directory URL: http://localhost/acme/directory/633239d3bb352061
+  - Domains: adwebtech.com, www.adwebtech.com
+  - DCV Type: http
+
+Result:
+Array
+(
+    [status] => TESTING_MODE
+    [message] => API call disabled - check logs for array data
+    [arr] => Array
+        (
+            [certificate] => Array
+                (
+                    [common_name] => adwebtech.com
+                    [dns_names] => Array
+                        (
+                            [0] => adwebtech.com
+                            [1] => www.adwebtech.com
+                        )
+
+                    [csr] => -----BEGIN CERTIFICATE REQUEST-----
+MIICszCCAZsCAQAwbjELMAkGA1UEBhMCSU4xFDASBgNVBAgMC01haGFyYXNodHJh
+MQ8wDQYDVQQHDAZNdW1iYWkxEjAQBgNVBAoMCUFkd2ViVGVjaDEMMAoGA1UECwwD
+Ti9BMRYwFAYDVQQDDA1hZHdlYnRlY2guY29tMIIBIjANBgkqhkiG9w0BAQEFAAOC
+AQ8AMIIBCgKCAQEAmUDdNASUuYqAUh6dyvtZn+fEVaLHEv4T53E3jEe1u3zhiOvo
+KV1swqinYdTBJEH3ApkYgwR4qzmMY5Ebf3beqrBudHz7xATMc2NKf8LUAc67BT9X
+V2lwBG3qF4bEaHgXxJQ2nwVdmmEB1SGxaU774a9apf81LmEC9LXQiBlueZtTQdno
+wrG0VA1WbStK6hoLlGZay5lqoWzUe5/q+dJ5rXJObFqn/P01Ejrlw0Q9ZpmkwIk2
+1/t93jo9CDtmItjg3H7ZMJpKKCEI8KsI0VocKImBM/VcwEqnAOOoVL4MNIXAJgEq
+BsFTO5/yayWoOCgv+uHZJdpCTqqdDqHROpjzFQIDAQABoAAwDQYJKoZIhvcNAQEL
+BQADggEBAFT9A0WmYa+dO8JPtpkzExEmWAShcZWBjkBI18eGGqipB34VyMFfREwb
+Nht8ENPV4wrewZHUkQZFop694dUgTWTeI+RK7o45OqS8M4cbpCWWhJuVHOBf6h5R
+XiMtab2FG04S1L+QCWzOUM9kJGqKlHdMNSPRbG5PQflhJWk/V/PCsSUQYWZWxD4f
+KH8gSbnY8ZZQS9Aa9O9/X85cVb6FK9OOz76etaPb6IzBw1NbcOMOv3M8+j1WgtQ3
+HklGWtlMpPVmrbPD3Dn0kUR7qv3ItYjI+5VYKAYKUsykJPDtj8F+ZKebu2Pawq0t
+dK3pu48E5woimXh1SZ+uFR+FcONTWtA=
+-----END CERTIFICATE REQUEST-----
+                    [server_platform] => Array
+                        (
+                            [id] => -1
+                        )
+
+                    [signature_hash] => sha256
+                    [ca_cert_id] => 89989989878
+                )
+
+            [order_validity] => Array
+                (
+                    [years] => 2
+                )
+
+            [disable_renewal_notifications] => 1
+            [dcv_method] => http-token
+            [locale] => en
+            [auto_renew] => 0
+            [payment_method] => balance
+            [additional_emails] => Array
+                (
+                    [0] => sandipan@adwebtech.com
+                )
+
+        )
+
+    [postArr] => Array
+        (
+            [certType] => SSL
+            [productCode] => ssl_dv_rapidssl
+            [CSR] => -----BEGIN CERTIFICATE REQUEST-----
+MIICszCCAZsCAQAwbjELMAkGA1UEBhMCSU4xFDASBgNVBAgMC01haGFyYXNodHJh
+MQ8wDQYDVQQHDAZNdW1iYWkxEjAQBgNVBAoMCUFkd2ViVGVjaDEMMAoGA1UECwwD
+Ti9BMRYwFAYDVQQDDA1hZHdlYnRlY2guY29tMIIBIjANBgkqhkiG9w0BAQEFAAOC
+AQ8AMIIBCgKCAQEAmUDdNASUuYqAUh6dyvtZn+fEVaLHEv4T53E3jEe1u3zhiOvo
+KV1swqinYdTBJEH3ApkYgwR4qzmMY5Ebf3beqrBudHz7xATMc2NKf8LUAc67BT9X
+V2lwBG3qF4bEaHgXxJQ2nwVdmmEB1SGxaU774a9apf81LmEC9LXQiBlueZtTQdno
+wrG0VA1WbStK6hoLlGZay5lqoWzUe5/q+dJ5rXJObFqn/P01Ejrlw0Q9ZpmkwIk2
+1/t93jo9CDtmItjg3H7ZMJpKKCEI8KsI0VocKImBM/VcwEqnAOOoVL4MNIXAJgEq
+BsFTO5/yayWoOCgv+uHZJdpCTqqdDqHROpjzFQIDAQABoAAwDQYJKoZIhvcNAQEL
+BQADggEBAFT9A0WmYa+dO8JPtpkzExEmWAShcZWBjkBI18eGGqipB34VyMFfREwb
+Nht8ENPV4wrewZHUkQZFop694dUgTWTeI+RK7o45OqS8M4cbpCWWhJuVHOBf6h5R
+XiMtab2FG04S1L+QCWzOUM9kJGqKlHdMNSPRbG5PQflhJWk/V/PCsSUQYWZWxD4f
+KH8gSbnY8ZZQS9Aa9O9/X85cVb6FK9OOz76etaPb6IzBw1NbcOMOv3M8+j1WgtQ3
+HklGWtlMpPVmrbPD3Dn0kUR7qv3ItYjI+5VYKAYKUsykJPDtj8F+ZKebu2Pawq0t
+dK3pu48E5woimXh1SZ+uFR+FcONTWtA=
+-----END CERTIFICATE REQUEST-----
+            [common_name] => adwebtech.com
+            [certvalidation] => DV
+            [validity] => 24
+            [webServer] => -1
+            [dcv_method] => http-token
+            [dnsNames] => Array
+                (
+                    [0] => adwebtech.com
+                    [1] => www.adwebtech.com
+                )
+
+            [conEmail] => sandipan@adwebtech.com
+            [ca_cert_id] => 89989989878
+            [orgWeb] => adwebtech.com
+        )
+
+)
+
+============================================================
+
+
+=== Testing Complete ===
